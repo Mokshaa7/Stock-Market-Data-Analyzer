@@ -1,0 +1,12 @@
+STOCK MARKET ANALYSIS REPORT
+========================================
+highest_price: Ticker
+AAPL    197.56759
+dtype: float64
+lowest_price: Ticker
+AAPL    122.210219
+dtype: float64
+average_close: Ticker
+AAPL    170.351416
+dtype: float64
+volatility: 0.012570030752994265
